@@ -1,6 +1,6 @@
-# Página de Atribuições de APS
+# EQUIPE
 ## Wermeson Rocha
-   * Visionário
+   * Empresário
    * Responsável pelas visões de negócio.
    * Analista o sistema para definir funcionalidades.
    * Contata o cliente para receber feedback sobre o sistema.
