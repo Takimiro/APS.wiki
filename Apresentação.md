@@ -14,4 +14,5 @@
    * Comerciante
    * Responsável pelos riscos do sistema.
    * Contata o usuário sobre a atual situação de seus pertences
-   * Responsável pela compra de lotes de chips de vendedores externos.
+   * Responsável pela compra de peças para desenvolvimento do produto.
+# CLIENTE
