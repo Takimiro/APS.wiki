@@ -1,6 +1,6 @@
 # EQUIPE
 ## Wermeson Rocha
-   * Empresário
+   * Negociante
    * Responsável pelas visões de negócio.
    * Analista o sistema para definir funcionalidades.
    * Contata o cliente para receber feedback sobre o sistema.
