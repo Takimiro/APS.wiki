@@ -1,3 +1,3 @@
-> Nosso projeto visa atuar na área de segurança de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. O sistema funciona rastreando qualquer bem privado do contratante, independente do que seja.
+Nosso projeto visa atuar na área de segurança de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. O sistema funciona rastreando qualquer bem privado do contratante, independente do que seja.
 
 **EXEMPLO**: O contratante está mudando de cidade/endereço e está preocupado com seus bens materiais levados por uma transportadora, e contratou nosso sistema para rastrear suas coisas e ficar lhe mandando relatórios periodicamente, contando sobre o estado de seus bens e onde se encontram no momento.
