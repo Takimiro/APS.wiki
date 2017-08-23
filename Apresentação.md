@@ -7,8 +7,9 @@
 ## Davi Barros Aragão
    * Programador
    * Responsável pelo desenvolvimento do sistema
-   * Cuida da consistência e da segurança dos o
+   * Cuida da consistência e da segurança dos objetos.
    * Cuida da manutenção dos chips.
+   * Programa os chips a fim de serem rastreados
 ## Matheus Cavalcante Romero
    * Comerciante
    * Responsável pelos riscos do sistema.
