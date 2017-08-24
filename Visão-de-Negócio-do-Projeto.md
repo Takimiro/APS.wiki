@@ -3,7 +3,7 @@ Nosso projeto visa atuar na área de segurança de bens privados, pois com o ava
 O sistema trabalhará usando chips eletrônicos instalados no objeto, esses chips estão programados para mandarem periodicamente, relatórios para os dispositivos cadastrados do usuário, seja ele um Desktop,Notebook ou Dispositivos Móveis e, além do relatório, a localização atual do bem.
 
 Dentre os serviços contratados estão previstos notificações para o contratante caso alguns incidentes ocorram com seus pertences, tais como:
-* **O veículo mudou a rota**
+* **O veículo alterou sua rota de destino**
 * **Seus pertences foram perdidos/danificados**
 * **Seus pertences foram roubados**
 * **O veículo de entrega não encontrou o endereço**
