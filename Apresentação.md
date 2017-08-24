@@ -16,6 +16,5 @@
    * Contata o usuário sobre a atual situação de seus pertences
    * Responsável pela compra de peças para desenvolvimento do produto.
 # CLIENTE
-<p>
+
 O Banco Nacional, deveras preocupado com o transporte físico de seu dinheiro e com o eventual sequestro do mesmo, contatou a equipe para desenvolver um sistema que cuidasse do rastreamento de seus carros fortes, e então viu a oportunidade de lucrar com seu sistema, vendendo o serviço para outras pessoas ou empresas.
-</p>
