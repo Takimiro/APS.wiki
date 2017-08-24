@@ -1,4 +1,4 @@
 # Tabela de conteúdo
 * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
 * [Envolvidos](https://github.com/Takimiro/APS/wiki/Apresenta%C3%A7%C3%A3o)
-* Tabela de riscos
+* [Lista de Riscos](https://github.com/Takimiro/APS/wiki/Lista-de-Riscos)
