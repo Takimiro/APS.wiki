@@ -1,3 +1,11 @@
-Nosso projeto visa atuar na área de segurança de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. O sistema funciona rastreando qualquer bem privado do contratante, independente do que seja.
+Nosso projeto visa atuar na área de segurança de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. O sistema funciona rastreando qualquer bem do contratante, independente do que seja.
+
+O sistema trabalhará usando chips eletrônicos instalados no objeto, esses chips estão programados para mandarem periodicamente, relatórios para os dispositivos cadastrados do usuário, seja ele um Desktop,Notebook ou Dispositivos Móveis e, além do relatório, a localização atual do bem.
+
+Dentre os serviços contratados estão previstos notificações para o contratante caso alguns incidentes ocorram com seus pertences, tais como:
+* **O veículo mudou a rota**
+* **Seus pertences foram perdidos/danificados**
+* **Seus pertences foram roubados**
+* **O veículo de entrega não encontrou o endereço**
 
 **EXEMPLO**: O contratante está mudando de cidade/endereço e está preocupado com seus bens materiais levados por uma transportadora, e contratou nosso sistema para rastrear suas coisas e ficar lhe mandando relatórios periodicamente, contando sobre o estado de seus bens e onde se encontram no momento.
