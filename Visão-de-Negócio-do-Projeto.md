@@ -8,5 +8,6 @@ Dentre os serviços contratados estão previstos notificações para o contratan
 * **Seus pertences foram roubados**
 * **O veículo de entrega não encontrou o endereço**
 * **A pessoa está fora da rota predefinida !**
+* **A pessoa está acima da velocidade previamente determinada.**
 
 **EXEMPLO**: O contratante está mudando de cidade/endereço e está preocupado com seus bens materiais levados por uma transportadora, e contratou nosso sistema para rastrear suas coisas e ficar lhe mandando relatórios periodicamente, contando sobre o estado de seus bens e onde se encontram no momento.
