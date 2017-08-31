@@ -29,3 +29,4 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
      - O objeto pode ter sido roubado e os ladrões encontraram e quebraram o rastreador
   - O indivíduo carregando o rastreador morreu
      - É enviada uma mensagem de condolência para o usuário
+  - O transporte carregando o objeto estacionou
