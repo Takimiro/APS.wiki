@@ -21,10 +21,11 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
 * O rastreador foi hackeado
   - O destino foi alterado para fins maliciosos
   - Os pertences do usuario foram parar muito longe de seu destino real
-* O sinal do rastreador ficou estático
- 
-* O individuo/objeto rastreado se livrou do rastreador
-  - O individuo a ser rastreado não estava de acordo e apenas se livrou do rastreador.(**Obervação: O contratante terá de arcar com o custo de um novo**)
-  - O individuo cansou de ter um stalker no pé dele e "se libertou"
-  - O objeto pode ter balançado muito, o que ocasionaria a queda do rastreador
-  - O objeto pode ter sido roubado e os ladrões encontraram e quebraram o rastreador
+* O sinal do rastreador ficou estático 
+  - O individuo/objeto rastreado se livrou do rastreador
+     - O individuo a ser rastreado não estava de acordo e apenas se livrou do rastreador.(**Obervação: O contratante terá de arcar com o custo de um novo**)
+     - O individuo cansou de ter um stalker no pé dele e "se libertou"
+     - O objeto pode ter balançado muito, o que ocasionaria a queda do rastreador
+     - O objeto pode ter sido roubado e os ladrões encontraram e quebraram o rastreador
+  - O indivíduo carregando o rastreador morreu
+     - É enviada uma mensagem de condolência para o usuário
