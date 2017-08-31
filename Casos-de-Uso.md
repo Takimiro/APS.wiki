@@ -20,7 +20,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
       checar em que direção o objeto foi
 * O rastreador foi hackeado
   - O destino foi alterado para fins maliciosos
-  - Os pertences do usuario foram parar muito longe de seu destino real
+  - Os pertences do usuário foram parar muito longe de seu destino real
 * O sinal do rastreador ficou estático 
   - O individuo/objeto rastreado se livrou do rastreador
      - O individuo a ser rastreado não estava de acordo e apenas se livrou do rastreador.(**Obervação: O contratante terá de arcar com o custo de um novo**)
