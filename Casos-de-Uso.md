@@ -6,3 +6,4 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   * 4 completos
 
 * # Casos de uso resumidos
+  *
