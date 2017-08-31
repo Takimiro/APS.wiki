@@ -22,7 +22,6 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   - O destino foi alterado para fins maliciosos
   - O filho do usuario quiz pregar uma peça em seus pais
   - Os pertences do usuario foram parar a 2.000Km do seus destino real
-
 * O sinal do rastreador ficou estático
   -
  
