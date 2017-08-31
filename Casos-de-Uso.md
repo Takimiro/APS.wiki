@@ -6,4 +6,6 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   * 4 completos
 
 * # Casos de uso resumidos
-  *
+  
+ *Rastreamento por perímetro fechado
+   - O usuário deseja que um de seus pertences permaneça dentro de um perimetro, e será notificado caso o mesmo saia do perímetro
