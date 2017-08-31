@@ -14,8 +14,8 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
       checar em que direção o objeto foi
  * O sinal do rastreador foi bloqueado
     * É determinado o motivo do bloqueio
-     - A bateria do rastreador esgotou
-     - O rastreador foi roubado
-     - O rastreador explodiu
+        - A bateria do rastreador esgotou
+        - O rastreador foi roubado
+        - O rastreador explodiu
     - É mandada uma mensagem de desculpas ao usuário explicando a situação
  
