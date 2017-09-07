@@ -33,9 +33,9 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
 
 * # Casos de uso Completos
  * Adicionar item
-    -O usuário deve dar um nome e ícone ao objeto
-    -Deve ter previamente o rastreador anexado ao objeto
-    -Deve ser informado o ip do rastreador
-    -O aplicativo deve verificar a disponibilidade do rastreador via ip
-    -Caso o IP não esteja disponível, a registração não será possível
+    - O usuário deve dar um nome e ícone ao objeto
+    - Deve ter previamente o rastreador anexado ao objeto
+    - Deve ser informado o ip do rastreador
+    - O aplicativo deve verificar a disponibilidade do rastreador via ip
+    - Caso o IP não esteja disponível, a registração não será possível
     - Caso esteja, o item será registrado.
