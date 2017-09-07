@@ -32,7 +32,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   - O transporte carregando o objeto estacionou
 
 * # Casos de uso Completos
- - Adicionar item
+ * Adicionar item
    -O usuário deve dar um nome e ícone ao objeto
    -Deve ter previamente o rastreador anexado ao objeto
    -Deve ser informado o ip do rastreador
