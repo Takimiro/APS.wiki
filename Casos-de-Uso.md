@@ -41,12 +41,28 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - O aplicativo deve verificar a disponibilidade do rastreador via ip
        - Caso o IP não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
+ * Restocar itens
+     - É feito uma previsão de vendas para o mês
+     - Encomenda-se itens necessários dos fornecedores
+         - A quantidade de itens encomendados é definido pela previsão
+         - Se algum fornecedor não tiver os itens necessários ou atrasar a entrega, é procurado um novo.
+         - É feito um teste de qualidade nos itens para evitar explosões
+             -Em caso de explosões:
+                 -Inicia-se processo judicial contra atual fornecedor
+                 -Procura-se novo fornecedor
+     - Se não houver verbas suficientes para reestoque:
+         - É procurado uma opção mais barata para o mesmo item
+         - Se ainda não houver verba suficiente:
+             - É feito um empréstimo com o banco que tiver menos juros
+             - Se ainda assim não houver verba suficiente
+                 - As ações da empresa são negociadas
+     
 
 * # Casos de uso Resumidos
    *Remover item
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançar seus destinos
-   *Definição de prioridade
+   *Definir prioridade
       - Quanto maior a prioridade de um item, mais frequentemente a localização é atualizada
       - Baixa prioridade ajuda a economizar bateria.
    
