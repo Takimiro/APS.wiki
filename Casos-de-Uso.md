@@ -67,5 +67,5 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
       - Quanto maior a prioridade de um item, mais frequentemente a localização é atualizada
       - Baixa prioridade ajuda a economizar bateria.
     * Vender rastreador
-     - É checada lista de encomendas do site
-     - O aparelho é empacotado com o IP e manual de instruções e enviado
+      - É checada lista de encomendas do site
+      - O aparelho é empacotado com o IP e manual de instruções e enviado
