@@ -62,10 +62,13 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
 * # Casos de uso Resumidos
    * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
-      - Itens destinados são removidos automaticamente após alcançar seus destinos
+      - Itens destinados são removidos automaticamente após alcançarem seus destinos
    * Definir prioridade
       - Quanto maior a prioridade de um item, mais frequentemente a localização é atualizada
       - Baixa prioridade ajuda a economizar bateria.
     * Vender rastreador
       - É checada lista de encomendas do site
       - O aparelho é empacotado com o IP e manual de instruções e enviado
+    * Anexação de rastreador
+      - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
+      - Caso o item seja grande, o usuário pode esconder o rastreador no item
