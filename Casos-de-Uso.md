@@ -54,8 +54,10 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
          - É procurado uma opção mais barata para o mesmo item
          - Se ainda não houver verba suficiente:
              - É feito um empréstimo com o banco que tiver menos juros
+             - O salário dos funcionários é diminuído 
              - Se ainda assim não houver verba suficiente
                  - As ações da empresa são negociadas
+                 - O funcionários são demitidos
      
 
 * # Casos de uso Resumidos
