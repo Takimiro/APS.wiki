@@ -59,10 +59,10 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
      
 
 * # Casos de uso Resumidos
-   *Remover item
+   * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançar seus destinos
-   *Definir prioridade
+   * Definir prioridade
       - Quanto maior a prioridade de um item, mais frequentemente a localização é atualizada
       - Baixa prioridade ajuda a economizar bateria.
    
