@@ -58,6 +58,10 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
              - Se ainda assim não houver verba suficiente
                  - As ações da empresa são negociadas
                  - O funcionários são demitidos
+ * Vender rastreador
+     - É checada lista de encomendas do site
+     - O aparelho é empacotado com o IP e manual de instruções e enviado
+     - 
      
 
 * # Casos de uso Resumidos
