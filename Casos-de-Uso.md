@@ -5,7 +5,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   * 4 informais
   * 4 completos
 
-* # Casos de uso informais 
+* # Casos de uso Informais 
   
  * Rastreamento por perímetro fechado
    - O usuário deseja que um de seus pertences permaneça dentro de um perimetro, e será notificado caso o mesmo saia do perímetro
@@ -42,7 +42,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
        - Caso o IP não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
 
-* # Casos de uso resumidos
+* # Casos de uso Resumidos
    *Remover item
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançar seus destinos
