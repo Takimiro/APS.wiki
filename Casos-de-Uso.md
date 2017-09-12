@@ -58,6 +58,20 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
              - Se ainda assim não houver verba suficiente
                  - As ações da empresa são negociadas
                  - O funcionários são demitidos
+* Notificações
+  - O rastreador notifica que o iten esta próximo de seu destino:
+    - informar quanto falta para chegar
+    - informar também sua posição atual
+      - O item não se econtra mais em sua rota original:
+        - informar qual sua localização atual
+        - caso o rastreador tenha sido desativado
+        - informar sua localização mais recente.
+         - O rastreador envia notifições em intervalos de tempo determinado:
+            - caso as notificações se atrasem
+            - verificar se o sinal do rastreador esta sofrendo alguma interferência.
+          
+          
+
 
 * # Casos de uso Resumidos
    * Remover item
