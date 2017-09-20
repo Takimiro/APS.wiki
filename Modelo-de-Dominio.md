@@ -1,1 +1,1 @@
-* Rela
+* [Relacionamento](https://github.com/Takimiro/APS/wiki/Relacionamentos)
