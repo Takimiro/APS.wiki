@@ -1,1 +1,2 @@
-# **Lista de Categorias**# 
+# **Lista de Categorias**
+* Classes de Domínio
