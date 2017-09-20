@@ -1,2 +1,2 @@
 # **Lista de Categorias**
-* ## Classes de Domínio
+* [Classes de Domínio] (https://github.com/Takimiro/APS/wiki/Classes-de-Dom%C3%ADnio)
