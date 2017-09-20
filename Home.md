@@ -3,4 +3,4 @@
 * [Envolvidos](https://github.com/Takimiro/APS/wiki/Apresenta%C3%A7%C3%A3o)
 * [Lista de Riscos](https://github.com/Takimiro/APS/wiki/Lista-de-Riscos)
 * [Casos de Uso](https://github.com/Takimiro/APS/wiki/Casos-de-Uso)
-* [Modelos de Domínio] (https://github.com/Takimiro/APS/wiki/Modelos-de-Dom%C3%ADnio)
+* [Modelos de Domínio](https://github.com/Takimiro/APS/wiki/Modelos-de-Dom%C3%ADnio)
