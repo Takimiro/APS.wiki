@@ -41,7 +41,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - O aplicativo deve verificar a disponibilidade do rastreador via ip
        - Caso o IP não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
- * Restocar itens
+ * Reestocar itens
      - É feito uma previsão de vendas para o mês
      - Encomenda-se itens necessários dos fornecedores
          - A quantidade de itens encomendados é definido pela previsão
