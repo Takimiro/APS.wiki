@@ -84,14 +84,17 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   - Frequência de sinal
     - O quão frequentemente a localização do item será requerida.
     - Quanto maior a frequência, mais rápido a bateria vai se esgotar.
+  - Velocidade limite
+    - O usuário define a velocidade máxima em que um objeto pode se mover
+    - Caso a velocidade seja ultrapassada, o usuário é notificado.
 
 * # Casos de uso Resumidos
    * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançarem seus destinos
-   * Definir prioridade
-      - Quanto maior a prioridade de um item, mais frequentemente a localização é atualizada
-      - Baixa prioridade ajuda a economizar bateria.
+   * Associar Transportador.
+      - Caso o item esteja sendo carregado por alguém, um entregador pode ser associado
+      - O usuário pode contatar o transportador através do aplicativo para ter informações mais detalhadas do produto.
     * Vender rastreador
       - É checada lista de encomendas do site
       - O aparelho é empacotado com o IP e manual de instruções e enviado
