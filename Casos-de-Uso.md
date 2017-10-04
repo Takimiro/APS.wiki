@@ -5,6 +5,8 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   * 4 informais
   * 4 completos
 
+![](https://imgur.com/xdcKFEa)
+
 * # Casos de uso Informais 
 
 * Determinar Situação do Sinal
