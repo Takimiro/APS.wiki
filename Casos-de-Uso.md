@@ -7,7 +7,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
 
 * # Casos de uso Informais 
 
-*Determinar Situação do Sinal
+* Determinar Situação do Sinal
    
  * O sinal do rastreador foi bloqueado
     * É determinado o motivo do bloqueio
@@ -66,9 +66,9 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - informar qual sua localização atual
   - caso o rastreador tenha sido desativado
     - informar sua localização antes de desativar completamente.
-  - Caso a bateria do rastreador fique abaixo de um limite
+  - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
- * Configurar rastreamento
+* Configurar rastreamento
    -Opção de área restrita
      -O usuário deve pre-definir uma área no qual o objeto pode se mover.
      -Se o item sair de certa área, o usuário é notificado.
