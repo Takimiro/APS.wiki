@@ -51,7 +51,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
                  - As ações da empresa são negociadas
                  - O funcionários são demitidos
 * Notificar
-  - O rastreador notifica que o item esta próximo de seu destino:
+  - O rastreador notifica que o item está próximo de seu destino:
     - informar quanto falta para chegar
     - informar também sua posição atual
   - O item não se encontra mais em sua rota original:
