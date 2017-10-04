@@ -10,6 +10,9 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
 * Determinar Situação do Sinal
    * Muitas vezes o sinal de um certo objeto pode apresentar comportamento inesperado, como ficar parado por um longo período de tempo ou simplesmente desaparecer, quando isso acontecer, o sistema deve tentar determinar o motivo de tal comportamento, como por exemplo, determinar se a bateria acabou, se o rastreador foi destruído ou se os créditos acabaram. Caso o rastreador pare de funcionar indefinidamente, é mandada uma mensagem de desculpas ao usuário explicando a situação,
 
+* Associar Destinatário
+   * Certas vezes, a pessoa que quer receber informações do item não é a mesma que adiciona o item ao aplicativo, portanto, pode-se associar usuários a um certo item, por exemplo, uma produto é enviado por um mercador, e o destinatário deseja saber precisamente o local de seu produto.
+
 * # Casos de uso Completos
  * Adicionar item
     - O usuário deve dar um nome e ícone ao objeto
