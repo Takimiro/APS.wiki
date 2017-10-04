@@ -58,21 +58,20 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
              - Se ainda assim não houver verba suficiente
                  - As ações da empresa são negociadas
                  - O funcionários são demitidos
-* Notificações
-  - O rastreador notifica que o iten esta próximo de seu destino:
+* Notificar
+  - O rastreador notifica que o item esta próximo de seu destino:
     - informar quanto falta para chegar
     - informar também sua posição atual
-      - O item não se econtra mais em sua rota original:
-        - informar qual sua localização atual
-        - caso o rastreador tenha sido desativado
-        - informar sua localização mais recente.
-         - O rastreador envia notifições em intervalos de tempo determinado:
-            - caso as notificações se atrasem
-            - verificar se o sinal do rastreador esta sofrendo alguma interferência.
-          
-          
+  - O item não se encontra mais em sua rota original:
+    - informar qual sua localização atual
+  - caso o rastreador tenha sido desativado
+    - informar sua localização antes de desativar completamente.
 
-
+* Configurar rastreamento
+    -Opção de área restrita
+         -O usuário deve pre-definir uma área no qual o objeto pode se mover.
+         -Se o item sair de certa área, o usuário é notificado.         
+  
 * # Casos de uso Resumidos
    * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
@@ -83,6 +82,6 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     * Vender rastreador
       - É checada lista de encomendas do site
       - O aparelho é empacotado com o IP e manual de instruções e enviado
-    * Anexação de rastreador
+    * Anexar rastreador
       - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
       - Caso o item seja grande, o usuário pode esconder o rastreador no item
