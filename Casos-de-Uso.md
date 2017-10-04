@@ -6,10 +6,9 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
   * 4 completos
 
 * # Casos de uso Informais 
-  
- * Rastreamento por perímetro fechado
-   - O usuário deseja que um de seus pertences permaneça dentro de um perimetro, e será notificado caso o mesmo saia do perímetro
-   - O objeto saiu do perimetro
+
+*Determinar Situação do Sinal
+   
  * O sinal do rastreador foi bloqueado
     * É determinado o motivo do bloqueio
         - A bateria do rastreador esgotou
@@ -41,6 +40,7 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - O aplicativo deve verificar a disponibilidade do rastreador via ip
        - Caso o IP não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
+
  * Reestocar itens
      - É feito uma previsão de vendas para o mês
      - Encomenda-se itens necessários dos fornecedores
@@ -66,12 +66,24 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - informar qual sua localização atual
   - caso o rastreador tenha sido desativado
     - informar sua localização antes de desativar completamente.
+  - Caso a bateria do rastreador fique abaixo de um limite
 
 * Configurar rastreamento
     -Opção de área restrita
          -O usuário deve pre-definir uma área no qual o objeto pode se mover.
-         -Se o item sair de certa área, o usuário é notificado.         
-  
+         -Se o item sair de certa área, o usuário é notificado.
+    -Opção de rota pré-definida
+         -O usuário deve traçar uma rota pela qual o objeto deve se mover estritamente.
+         -Se o item sair da área, o usuário será notificado.
+    -Opção de distância
+         -O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
+         -Se o item ultrapassar essa distância limite o usuário será notificado.
+    -Armazenar rota
+         -A cada requerimento de local, a posição do objeto é armazenada e interligada para formar uma rota.
+         -A precisão da rota é determinada pela frequência do sinal
+    -Frequência de sinal
+         -O quão frequentemente a localização do item será requerida.
+         -Quanto maior a frequência, mais rápido a bateria vai se esgotar.
 * # Casos de uso Resumidos
    * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
