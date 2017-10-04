@@ -68,22 +68,22 @@ https://docs.google.com/presentation/d/19wDoj_jqi-YJbzYJZf-UBdBicfgwYnNPYw57zoUn
     - informar sua localização antes de desativar completamente.
   - Caso a bateria do rastreador fique abaixo de um limite
 
-* Configurar rastreamento
-  -Opção de área restrita
-    -O usuário deve pre-definir uma área no qual o objeto pode se mover.
-    -Se o item sair de certa área, o usuário é notificado.
-  -Opção de rota pré-definida
-    -O usuário deve traçar uma rota pela qual o objeto deve se mover estritamente.
-    -Se o item sair da área, o usuário será notificado.
-  -Opção de distância
-    -O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
-    -Se o item ultrapassar essa distância limite o usuário será notificado.
-  -Armazenar rota
-    -A cada requerimento de local, a posição do objeto é armazenada e interligada para formar uma rota.
-    -A precisão da rota é determinada pela frequência do sinal
-  -Frequência de sinal
-    -O quão frequentemente a localização do item será requerida.
-    -Quanto maior a frequência, mais rápido a bateria vai se esgotar.
+* * Configurar rastreamento
+*   -Opção de área restrita
+*     -O usuário deve pre-definir uma área no qual o objeto pode se mover.
+*     -Se o item sair de certa área, o usuário é notificado.
+*   -Opção de rota pré-definida
+*     -O usuário deve traçar uma rota pela qual o objeto deve se mover estritamente.
+*     -Se o item sair da área, o usuário será notificado.
+*   -Opção de distância
+*     -O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
+*     -Se o item ultrapassar essa distância limite o usuário será notificado.
+*   -Armazenar rota
+*     -A cada requerimento de local, a posição do objeto é armazenada e interligada para formar uma rota.
+*     -A precisão da rota é determinada pela frequência do sinal
+*   -Frequência de sinal
+*     -O quão frequentemente a localização do item será requerida.
+*     -Quanto maior a frequência, mais rápido a bateria vai se esgotar.
 * # Casos de uso Resumidos
    * Remover item
       - Selecione um item na tela de rastreamento e clique em remover
