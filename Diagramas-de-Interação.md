@@ -1,2 +1,2 @@
 # **Diagramas de Comunicação**
-![](https://i.imgur.com/3yS0udG.png?1)
+![](https://i.imgur.com/d0kLUoF.png?1)
