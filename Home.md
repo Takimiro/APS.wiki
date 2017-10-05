@@ -6,4 +6,4 @@
 * [Lista de Riscos](https://github.com/Takimiro/APS/wiki/Lista-de-Riscos)
 * [Casos de Uso](https://github.com/Takimiro/APS/wiki/Casos-de-Uso)
 * [Modelo de Domínio e Diagramas de Sequências](https://github.com/Takimiro/APS/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
-* [Diagramas de Interação]
+* [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
