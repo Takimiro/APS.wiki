@@ -16,4 +16,5 @@
 
 # **Diagramas de Comunicação**
 
+![](https://i.imgur.com/T1PRvr6.png)
 ![](https://i.imgur.com/nq9WyVQ.png?1)
