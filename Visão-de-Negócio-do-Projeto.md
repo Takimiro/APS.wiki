@@ -1,4 +1,4 @@
-Nosso projeto visa atuar na área de rastreamento de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. A empresa oferece o rastreamento de bens em geral. Nosso sistema funciona rastreando qualquer bem do contratante, independente do que seja.
+Nosso projeto visa atuar na área de rastreamento de bens privados, pois com o avanço da criminalidade a chance de termos um bem roubado é grande. A empresa oferece o rastreamento de bens em geral. O sistema funciona rastreando qualquer bem do contratante, independente do que seja.
 
 O sistema de rastreamento trabalhará usando dispositivos eletrônicos que poderão ser instalados no objeto, ou se o que deseja ser rastreado for uma pessoa, o será entregue um dispositivo que ele carregará consigo. Esses dispositivos estão programados para mandarem periodicamente, relatórios para os dispositivos cadastrados do usuário, seja ele um Desktop,Notebook ou Dispositivos Móveis e, além do relatório, a localização atual do bem ou pessoa.
 
