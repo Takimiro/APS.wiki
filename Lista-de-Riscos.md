@@ -7,6 +7,6 @@
 * Falta comprometimento de um profissional
 * Falta de saúde de algum profissional
 ## Em relação ao negócio
-* Quebra do ship
+* Quebra do chip
 * Ações jurídicas devida a falta de privacidade
-* Verba insuficiente para alugar o satélite
+* Verba insuficiente para restocar itens
