@@ -1,3 +1,3 @@
 ## **Glossário do projeto**
 
-![](https://i.imgur.com/ovZazz8.png?1)
+![](https://i.imgur.com/BEZEU1G.png?1)
