@@ -1,4 +1,6 @@
 ![](https://i.imgur.com/fbtVWtm.png)
+Track-It é um aplicativo que visa oferecer mais segurança para seus pertences com mais flexibilidade, adicionando novas funcionalidades como comunicação e várias opções de rastreamento.
+
 # Tabela de conteúdo
 * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
 * [Glossário](https://github.com/Takimiro/APS/wiki/Gloss%C3%A1rio)
