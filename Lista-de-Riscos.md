@@ -2,7 +2,7 @@
 ## Em relação ao projeto
 * Alteração nos requisitos
 * Insatisfação do cliente
-* Perda do insvestimento
+* Perda de insvestimento
 * Estouro do tempo estimado
 * Falta comprometimento dos membros da equipe
 * Falta de saúde de algum profissional
