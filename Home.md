@@ -1,4 +1,4 @@
-![](https://i.imgur.com/7cNvwhW.png)
+![](https://i.imgur.com/fbtVWtm.png)
 
 Track-it é um aplicativo que visa oferecer mais segurança para seus pertences com mais flexibilidade, adicionando novas funcionalidades como comunicação e várias opções de rastreamento.
 
@@ -15,4 +15,4 @@ Track-it é um aplicativo que visa oferecer mais segurança para seus pertences 
 * [Modelo de Domínio e Diagramas de Sequências](https://github.com/Takimiro/APS/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
 * [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
 
-![](https://i.imgur.com/fbtVWtm.png)
+![](https://i.imgur.com/7cNvwhW.png)
