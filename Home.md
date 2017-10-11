@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Ns7P3Nr.png?1)
+
 
 # Tabela de conteúdo
 * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
@@ -8,3 +8,5 @@
 * [Casos de Uso](https://github.com/Takimiro/APS/wiki/Casos-de-Uso)
 * [Modelo de Domínio e Diagramas de Sequências](https://github.com/Takimiro/APS/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
 * [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
+* [Cronograma](https://github.com/Takimiro/APS/wiki/Cronograma)
+
