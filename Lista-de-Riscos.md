@@ -4,7 +4,7 @@
 * Insatisfação do cliente
 * Perda do insvestimento
 * Estouro do tempo estimado
-* Falta comprometimento de um profissional
+* Falta comprometimento dos membros da equipe
 * Falta de saúde de algum profissional
 ## Em relação ao negócio
 * Quebra do chip
