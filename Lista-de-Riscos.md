@@ -4,8 +4,7 @@
 * Insatisfação do cliente
 * Perda de investimento
 * Estouro do tempo estimado
-* Falta comprometimento dos membros da equipe
-* Falta de saúde de algum profissional
+* Falta de comprometimento dos membros da equipe
 ## Em relação ao negócio
 * Quebra do chip
 * Ações jurídicas devido a falta de privacidade
