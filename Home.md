@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/fbtVWtm.png)
+
 Track-It é um aplicativo que visa oferecer mais segurança para seus pertences com mais flexibilidade, adicionando novas funcionalidades como comunicação e várias opções de rastreamento.
 
 # Tabela de conteúdo
