@@ -8,5 +8,5 @@
 * Falta de saúde de algum profissional
 ## Em relação ao negócio
 * Quebra do chip
-* Ações jurídicas devida a falta de privacidade
+* Ações jurídicas devido a falta de privacidade
 * Verba insuficiente para restocar itens
