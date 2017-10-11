@@ -16,7 +16,7 @@
    * Caso o usuário deseje recuperar um item distante, o aplicativo pode servir como um Gps, criando uma rota até a posição determinada pelo rastreador.
 
 * # Casos de uso Completos
- * Adicionar item
+ * ### Adicionar item
     - O usuário deve informar o número do chip por meio do QR Code atrás do rastreador
     - O número será armazenado e criptografado, junto com as outras informações dos itens
     - O usuário deve dar um nome e ícone ao objeto
@@ -27,7 +27,7 @@
        - Caso o sinal não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
 
- * Reestocar itens
+ * ### Reestocar itens
      - É feito uma previsão de vendas para o mês
      - Encomenda-se itens necessários dos fornecedores
          - A quantidade de itens encomendados é definido pela previsão
@@ -44,7 +44,7 @@
              - Se ainda assim não houver verba suficiente
                  - As ações da empresa são negociadas
                  - O funcionários são demitidos
-* Notificar
+* ### Notificar
   - O rastreador notifica que o item está próximo de seu destino:
     - informar quanto falta para chegar
     - informar também sua posição atual
@@ -54,7 +54,7 @@
     - informar sua localização antes de desativar completamente.
   - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
-* Configurar rastreamento
+* ### Configurar rastreamento
   - Opção de área restrita
     - O usuário deve pre-definir uma área no qual o objeto pode se mover.
     - Se o item sair de certa área, o usuário é notificado.
@@ -75,15 +75,15 @@
     - Caso a velocidade seja ultrapassada, o usuário é notificado.
 
 * # Casos de uso Resumidos
-   * Remover item
+   * ### Remover item
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançarem seus destinos
-   * Associar Transportador.
+   * ### Associar Transportador.
       - Caso o item esteja sendo carregado por alguém, um entregador pode ser associado
       - O usuário pode contatar o transportador através do aplicativo para ter informações mais detalhadas do produto.
-    * Vender rastreador
+    * ### Vender rastreador
       - É checada lista de encomendas do site
       - O aparelho é empacotado com o IP e manual de instruções e enviado
-    * Anexar rastreador
+    * ### Anexar rastreador
       - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
       - Caso o item seja grande, o usuário pode esconder o rastreador no item
