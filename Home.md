@@ -1,4 +1,4 @@
-
+![Banner](https://s3.amazonaws.com/assets.mockflow.com/app/bannerpro/company/C2e1db4b482214a8a95fc6676ec6828e9/projects/D16032800ee4b1a525150990ae9f79b1a/images/D41ad002b20562f0102245b89639af3d2)
 
 # Tabela de conteúdo
 * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
