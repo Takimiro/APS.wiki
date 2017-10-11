@@ -17,13 +17,14 @@
 
 * # Casos de uso Completos
  * Adicionar item
+    - O usuário deve informar o número do chip por meio do QR Code atrás do rastreador
+    - O número será armazenado e criptografado, junto com as outras informações dos itens
     - O usuário deve dar um nome e ícone ao objeto
        - Caso não seja definido um ícone, será usado um default
        - Caso não seja definido um nome, o registro de item não será possível
     - Deve ter previamente o rastreador anexado ao objeto
-    - Deve ser informado o ip do rastreador
-    - O aplicativo deve verificar a disponibilidade do rastreador via ip
-       - Caso o IP não esteja disponível, a registração não será possível
+    - O aplicativo deve verificar a disponibilidade do rastreador
+       - Caso o sinal não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
 
  * Reestocar itens
