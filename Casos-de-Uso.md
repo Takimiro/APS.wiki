@@ -38,24 +38,30 @@
   - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
 * ### Configurar rastreamento - CDU003
-  - Opção de área restrita
-    - O usuário deve pre-definir uma área no qual o objeto pode se mover.
-    - Se o item sair de certa área, o usuário é notificado.
-  - Opção de rota pré-definida
-    - O usuário deve traçar uma rota pela qual o objeto deve se mover estritamente.
-    - Se o item sair da área, o usuário será notificado.
-  - Opção de distância
-    - O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
-    - Se o item ultrapassar essa distância limite o usuário será notificado.
-  - Armazenar rota
-    - A cada requerimento de local, a posição do objeto é armazenada e interligada para formar uma rota.
-    - A precisão da rota é determinada pela frequência do sinal
-  - Frequência de sinal
-    - O quão frequentemente a localização do item será requerida.
-    - Quanto maior a frequência, mais rápido a bateria vai se esgotar.
-  - Velocidade limite
-    - O usuário define a velocidade máxima em que um objeto pode se mover
-    - Caso a velocidade seja ultrapassada, o usuário é notificado.
+  - **Pré-Requisito:** Item precisa ter sido adicionado
+  - **Ator Principal:** Usuário
+  - **Interessados**:
+      - Usuário quer mudar atributos de um item
+  - **Garantia de sucesso:** O item passará a obedecer suas novas configurações
+  - **Fluxo principal:**
+    - Opção de área restrita
+      - O usuário deve pre-definir uma área no qual o objeto pode se mover.
+      - Se o item sair de certa área, o usuário é notificado.
+    - Opção de rota pré-definida
+      - O usuário deve traçar uma rota pela qual o objeto deve se mover estritamente.
+      - Se o item sair da área, o usuário será notificado.
+    - Opção de distância
+      - O usuário deve determinar uma distância limite de um local fixo ou de si mesmo
+      - Se o item ultrapassar essa distância limite o usuário será notificado.
+    - Armazenar rota
+      - A cada requerimento de local, a posição do objeto é armazenada e interligada para formar uma rota.
+      - A precisão da rota é determinada pela frequência do sinal
+    - Frequência de sinal
+      - O quão frequentemente a localização do item será requerida.
+      - Quanto maior a frequência, mais rápido a bateria vai se esgotar.
+    - Velocidade limite
+      - O usuário define a velocidade máxima em que um objeto pode se mover
+      - Caso a velocidade seja ultrapassada, o usuário é notificado.
 * ### Associar Transportador - CDU004
     - **Pré-Requisito:** Transportador precisa ter aplicativo
     - **Ator Principal:** Usuário
