@@ -14,13 +14,13 @@
 
 ![](https://i.imgur.com/XsOAWjN.png?1)
 
- * ### Adicionar Créditos - CDU
-
-![](https://i.imgur.com/vRzPJrb.png)
-
- * ### Notificar - CDU003
+ * ### Notificar - CDU002
 ![](https://i.imgur.com/ui1Mmh8.png)
 
- * ### Configurar - CDU004
+ * ### Configurar - CDU003
 
 ![](https://i.imgur.com/CJd8CuO.png)
+
+ * ### Adicionar Créditos - CDU007
+
+![](https://i.imgur.com/vRzPJrb.png)
