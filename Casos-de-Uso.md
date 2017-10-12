@@ -1,16 +1,24 @@
 
 * # Casos de uso Completos
  * ### Adicionar item - CDU001
+  - **Pré-Requisito:** Ter um rastreador disponível
+  - **Ator Principal:** Usuário
+  - **Interessados**:
+      - Usuário deseja adicionar novo item ao sistema
+  - **Garantia de sucesso:** O Item será registrado no aplicativo
+  - **Fluxo Principal:**
     - O usuário deve informar o número do chip por meio do QR Code atrás do rastreador
     - O número será armazenado e criptografado, junto com as outras informações dos itens
     - O usuário deve dar um nome e ícone ao objeto
-       - Caso não seja definido um ícone, será usado um default
-       - Caso não seja definido um nome, o registro de item não será possível
-    - Deve ter previamente o rastreador anexado ao objeto
     - O aplicativo deve verificar a disponibilidade do rastreador
-       - Caso o sinal não esteja disponível, a registração não será possível
-       - Caso esteja, o item será registrado.
-
+    - O Item será adicionado
+  - **Fluxo Alternativo:** 
+       - Usuário não definiu ícone
+          - Ícone default é utilizado
+       - Usuário não definiu um nome
+          - O registro do item não será possível
+       - O sinal do rastreador não está disponível
+          - O registro do item não será possível
 * ### Notificar - - CDU002
   - **Pré-Requisito:** Item precisa ter sido adicionado
   - **Ator Principal:** Sistema
