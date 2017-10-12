@@ -21,5 +21,6 @@
 **Notificar - CDU003**
 ![](https://i.imgur.com/ui1Mmh8.png)
 
+**Configurar - CDU004**
 
 ![](https://i.imgur.com/CJd8CuO.png)
