@@ -1,10 +1,10 @@
 # **Modelo de Domínio**
-*  **Lista de Categorias**
+ * ### Lista de Categorias
 
 ![](https://i.imgur.com/BhVBnOg.png?1)
 
 
-*  **Modelo de Domínio**
+ * ### Modelo de Domínio
 
 ![](https://i.imgur.com/TH0Eyhf.png?1)
 
