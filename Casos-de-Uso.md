@@ -13,7 +13,7 @@
 
 * ### Notificar - - CDU002
   - **Pré-Requisito:** Item precisa ter sido adicionado
-  - **Ator Principal:** Rastreador
+  - **Ator Principal:** Sistema
   - **Interessados**:
       - Usuário deseja receber informações do item sem ter que entrar no aplicativo
   - **Garantia de sucesso:** O aplicativo enviará condições periódicas de acordo com as condições
