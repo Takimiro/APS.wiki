@@ -37,7 +37,7 @@
     - informar sua localização antes de desativar completamente.
   - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
-* ### Configurar rastreamento - - CDU003
+* ### Configurar rastreamento - CDU003
   - Opção de área restrita
     - O usuário deve pre-definir uma área no qual o objeto pode se mover.
     - Se o item sair de certa área, o usuário é notificado.
@@ -56,14 +56,26 @@
   - Velocidade limite
     - O usuário define a velocidade máxima em que um objeto pode se mover
     - Caso a velocidade seja ultrapassada, o usuário é notificado.
-
+* ### Associar Transportador - CDU004
+    - **Pré-Requisito:** Transportador precisa ter aplicativo
+    - **Ator Principal:** Usuário
+    - **Interessados**: 
+      - Usuário quer ter maiores informações do estado de seu item
+      - Empresa deseja oferecer maior suporte em relação ao transporte de itens
+    - **Garantia de sucesso:** A comunicação entre o cliente e o transportador foi estabelecida e agora podem se comunicar
+    - **Fluxo principal:**
+      - O usuário manda uma solicitação de comunicação para o nick do transportador
+      - O transportador aceita a solicitação
+      - O usuário associa o transportador a um item
+    - **Fluxo alternativo:**
+      - O Transportador recusou a solicitação
+      - O transportador desinstalou o aplicativo
 * # Casos de uso Resumidos
    * ### Remover item - CDU 009
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançarem seus destinos
-   * ### Associar Transportador - CDU010
-      - Caso o item esteja sendo carregado por alguém, um entregador pode ser associado
-      - O usuário pode contatar o transportador através do aplicativo para ter informações mais detalhadas do produto.
+   * ### GENERIC CASE - CDU010
+      
     * ### Vender rastreador - CDU011
       - É checada lista de encomendas do site
       - O aparelho é empacotado com o chip e manual de instruções e é enviado
