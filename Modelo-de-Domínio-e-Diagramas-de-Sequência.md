@@ -10,17 +10,17 @@
 
 # **Diagramas de Sequência**
 
-**Adicionar Item**
+ * ### Adicionar Item - CDU001
 
 ![](https://i.imgur.com/XsOAWjN.png?1)
 
-**Adicionar Créditos**
+ * ### Adicionar Créditos - CDU
 
 ![](https://i.imgur.com/vRzPJrb.png)
 
-**Notificar - CDU003**
+ * ### Notificar - CDU003
 ![](https://i.imgur.com/ui1Mmh8.png)
 
-**Configurar - CDU004**
+ * ### Configurar - CDU004
 
 ![](https://i.imgur.com/CJd8CuO.png)
