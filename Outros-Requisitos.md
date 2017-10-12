@@ -1,6 +1,6 @@
 # Especificação Suplementar
 ![](https://i.imgur.com/kwXIIDA.png?1)
-![](https://i.imgur.com/jjiBQ6s.png?1)
+![](https://i.imgur.com/aRNzmrc.png?1)
 # Visão
 ![](https://i.imgur.com/kwXIIDA.png?1)
 ![](https://i.imgur.com/DnyvkAg.png?1)
