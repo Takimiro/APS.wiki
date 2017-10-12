@@ -1,16 +1,16 @@
-1-_________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________
 * **OPERAÇÃO:** Nomear Item                                       //CRIAÇÃO, REMOÇÃO, ASSOCIAÇÃO, MODIFICAÇÃO 
 * **REFERÊNCIA CRUZADA:** Adicionar Item - CDU001
 * **PRÉ-CONDIÇÕES:** Registramento em andamento
 * **PÓS-CONDIÇÕES:** Nome do objeto alterado (modificação)
-2-_________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________
 * **OPERAÇÃO:** Mandar solicitação
 * **REFERÊNCIA CRUZADA:** Associar Transportador - CDU004
 * **PRÉ-CONDIÇÕES:** 
   - Associação em andamento
   - Usuário precisa do nick do transportador
 * **PÓS-CONDIÇÕES:** Request criada no inbox do transportador (criação)
-3-_________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________
 * **OPERAÇÃO:** Restringir Área
 * **REFERÊNCIA CRUZADA:** Configurar Item - CDU003
 * **PRÉ-CONDIÇÕES:** 
@@ -19,7 +19,7 @@
 * **PÓS-CONDIÇÕES:** 
   - Mudança na configuração de rastreamento do item (modificação)
   - Criação de área demarcada no mapa(criação)
-4-_________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________
 * **OPERAÇÃO:** Determinar Proximidade
 * **REFERÊNCIA CRUZADA:** Notificar - CDU002
 * **PRÉ-CONDIÇÕES:** 
