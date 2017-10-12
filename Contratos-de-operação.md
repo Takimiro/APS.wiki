@@ -18,4 +18,11 @@ ________________________________________________________________________________
 * **PÓS-CONDIÇÕES:** 
   - Mudança na configuração de rastreamento do item (modificação)
   - Criação de área demarcada no mapa(criação)
- 
+___________________________________________________________________________________________________________________________
+* **OPERAÇÃO:** Determinar Proximidade
+* **REFERÊNCIA CRUZADA:** Notificar - CDU002
+* **PRÉ-CONDIÇÕES:** 
+  - Item tem notificações ligadas para proximidade do destino
+  - Usuário solicitou estimação de proximidade manualmente
+* **PÓS-CONDIÇÕES:** 
+  - Valor do tempo restante é alterado (modificação)
