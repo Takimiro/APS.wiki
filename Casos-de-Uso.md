@@ -2,21 +2,21 @@
 
 * # Casos de uso Informais 
 
-* ### Determinar Situação do Sinal
+* ### Determinar Situação do Sinal - CDU005
    * Muitas vezes o sinal de um certo objeto pode apresentar comportamento inesperado, como ficar parado por um longo período de tempo ou simplesmente desaparecer, quando isso acontecer, o sistema deve tentar determinar o motivo de tal comportamento, como por exemplo, determinar se a bateria acabou, se o rastreador foi destruído ou se os créditos acabaram. Caso o rastreador pare de funcionar indefinidamente, é mandada uma mensagem de desculpas ao usuário explicando a situação,
 
-* ### Associar Destinatário
+* ### Associar Destinatário - - CDU006
    * Certas vezes, a pessoa que quer receber informações do item não é a mesma que adiciona o item ao aplicativo, portanto, pode-se associar usuários a um certo item, por exemplo, uma produto é enviado por um mercador, e o destinatário deseja saber precisamente o local de seu produto.
 
-* ### Adicionar créditos
+* ### Adicionar créditos - CDU007
 
    * Para permitir que o sistema continue funcionando, o chip do rastreador precisa de créditos, o usuário faz micro pagamentos dentro do aplicativo para recarregar os rastreadores associados a ele, onde, além do preço dos créditos, são incluídas taxas para pagar o funcionamento dos servidores, para evitar que o usuário coloque crédito manualmente no seu rastreador, o número do chip é omitido no processo de venda.
 
-* ### Recuperar itens
+* ### Recuperar itens - CDU008
    * Caso o usuário deseje recuperar um item distante, o aplicativo pode servir como um Gps, criando uma rota até a posição determinada pelo rastreador.
 
 * # Casos de uso Completos
- * ### Adicionar item
+ * ### Adicionar item - CDU001
     - O usuário deve informar o número do chip por meio do QR Code atrás do rastreador
     - O número será armazenado e criptografado, junto com as outras informações dos itens
     - O usuário deve dar um nome e ícone ao objeto
@@ -27,24 +27,7 @@
        - Caso o sinal não esteja disponível, a registração não será possível
        - Caso esteja, o item será registrado.
 
- * ### Reestocar itens
-     - É feito uma previsão de vendas para o mês
-     - Encomenda-se itens necessários dos fornecedores
-         - A quantidade de itens encomendados é definido pela previsão
-         - Se algum fornecedor não tiver os itens necessários ou atrasar a entrega, é procurado um novo.
-         - É feito um teste de qualidade nos itens para evitar explosões
-             -Em caso de explosões:
-                 -Inicia-se processo judicial contra atual fornecedor
-                 -Procura-se novo fornecedor
-     - Se não houver verbas suficientes para reestoque:
-         - É procurado uma opção mais barata para o mesmo item
-         - Se ainda não houver verba suficiente:
-             - É feito um empréstimo com o banco que tiver menos juros
-             - O salário dos funcionários é diminuído 
-             - Se ainda assim não houver verba suficiente
-                 - As ações da empresa são negociadas
-                 - O funcionários são demitidos
-* ### Notificar
+* ### Notificar - - CDU002
   - O rastreador notifica que o item está próximo de seu destino:
     - informar quanto falta para chegar
     - informar também sua posição atual
@@ -54,7 +37,7 @@
     - informar sua localização antes de desativar completamente.
   - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
-* ### Configurar rastreamento
+* ### Configurar rastreamento - - CDU003
   - Opção de área restrita
     - O usuário deve pre-definir uma área no qual o objeto pode se mover.
     - Se o item sair de certa área, o usuário é notificado.
@@ -75,15 +58,15 @@
     - Caso a velocidade seja ultrapassada, o usuário é notificado.
 
 * # Casos de uso Resumidos
-   * ### Remover item
+   * ### Remover item - CDU 009
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançarem seus destinos
-   * ### Associar Transportador.
+   * ### Associar Transportador - CDU010
       - Caso o item esteja sendo carregado por alguém, um entregador pode ser associado
       - O usuário pode contatar o transportador através do aplicativo para ter informações mais detalhadas do produto.
-    * ### Vender rastreador
+    * ### Vender rastreador - CDU011
       - É checada lista de encomendas do site
-      - O aparelho é empacotado com o IP e manual de instruções e enviado
-    * ### Anexar rastreador
+      - O aparelho é empacotado com o chip e manual de instruções e é enviado
+    * ### Anexar rastreador - CDU012
       - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
       - Caso o item seja grande, o usuário pode esconder o rastreador no item
