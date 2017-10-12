@@ -94,10 +94,16 @@
    * ### Remover item - CDU 009
       - Selecione um item na tela de rastreamento e clique em remover
       - Itens destinados são removidos automaticamente após alcançarem seus destinos
-   * ### GENERIC CASE - CDU010
-      
+   * ### Comprar rastreador - CDU010
+      - Seleciona-se a aba de loja no aplicativo
+      - Seleciona-se o modelo do rastreador
+      - Informa-se local de entrega
+      - O preço é determinado
+      - Seleciona-se um método de pagamento
+      - Aguarda-se o pagamento
+      - Item é adicionado a lista de encomendas
     * ### Vender rastreador - CDU011
-      - É checada lista de encomendas do site
+      - É checada lista de encomendas no servidor
       - O aparelho é empacotado com o chip e manual de instruções e é enviado
     * ### Anexar rastreador - CDU012
       - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
