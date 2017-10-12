@@ -28,14 +28,20 @@
        - Caso esteja, o item será registrado.
 
 * ### Notificar - - CDU002
-  - O rastreador notifica que o item está próximo de seu destino:
-    - informar quanto falta para chegar
-    - informar também sua posição atual
-  - O item não se encontra mais em sua rota original:
-    - informar qual sua localização atual
-  - caso o rastreador tenha sido desativado
-    - informar sua localização antes de desativar completamente.
-  - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
+  - **Pré-Requisito:** Item precisa ter sido adicionado
+  - **Ator Principal:** Rastreador
+  - **Interessados**:
+      - Usuário deseja receber informações do item sem ter que entrar no aplicativo
+  - **Garantia de sucesso:** O aplicativo enviará condições periódicas de acordo com as condições
+  - **Fluxo Principal:**
+    - O rastreador notifica que o item está próximo de seu destino:
+      - informar quanto falta para chegar
+      - informar também sua posição atual
+    - O item não se encontra mais em sua rota original:
+      - informar qual sua localização atual
+    - caso o rastreador tenha sido desativado
+      - informar sua localização antes de desativar completamente.
+    - Caso a bateria do rastreador fique abaixo de um limite pré-definido.
 
 * ### Configurar rastreamento - CDU003
   - **Pré-Requisito:** Item precisa ter sido adicionado
