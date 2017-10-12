@@ -12,7 +12,7 @@
 
 ![](https://i.imgur.com/XsOAWjN.png?1)
 ![](https://i.imgur.com/vRzPJrb.png)
-![](https://i.imgur.com/2uavHyz.png?1)
+![](https://i.imgur.com/ui1Mmh8.png)
 ![](https://i.imgur.com/PQ7EV3b.png)
 
 # **Diagramas de Comunicação**
