@@ -1,6 +1,6 @@
 # Lista de Riscos
 ## Em relação ao projeto
-* Alteração nos requisitos
+* Alteração nos requisitos: constante troca de requisitos faz com que o projeto de prolongue
 * Insatisfação do cliente
 * Perda de investimento
 * Estouro do tempo estimado
