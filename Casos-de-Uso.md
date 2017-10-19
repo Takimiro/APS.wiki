@@ -5,7 +5,8 @@
     - **Ator Principal:** Sistema
     - **Interessados**:
       - Usuário deseja ver a localização atual      
-    - **Garantia de sucesso:** O aplicativo recebeu a nova posição dos servidores e a posição condiz com a posição real    - **Fluxo Principal:**
+    - **Garantia de sucesso:** O aplicativo recebeu a nova posição dos servidores e a posição condiz com a posição real    
+    - **Fluxo Principal:**
       - Sistema recebe pedido de atualização de posição
       - O sistema manda um request ao servidor
       - O servidor do rastreador contata o servidor da operadora com um pedido de localização
@@ -13,10 +14,12 @@
       - O servidor da operadora retorna a posição atualizada ao servidor do rastreador
       - O sistema atualiza a posição na interface
     - **Fluxo Alternativo:** 
-          - Servidores da operadora não recebem request de atualização
-              - Novo request é realizado
-          - Servidores da operadora não conseguem contatar o satélite
-              - Novo request é utilizado
+      - Servidores da operadora não recebem request de atualização
+         - Novo request é realizado
+      - Servidores da operadora não conseguem contatar o satélite
+         - Novo request é realizado
+      - Servidores do rastreador não conseguem ser contatados
+         - Operação é cancelada
  * ### Adicionar item - CDU001
     - **Pré-Requisito:** Ter um rastreador disponível
     - **Ator Principal:** Usuário
