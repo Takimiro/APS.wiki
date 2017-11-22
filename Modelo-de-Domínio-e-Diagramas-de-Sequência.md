@@ -8,7 +8,6 @@
 
 ![](https://i.imgur.com/DFGcd4D.png?1)
 
-https://i.imgur.com/TH0Eyhf.png?1
 
 # **Diagramas de Sequência**
 
