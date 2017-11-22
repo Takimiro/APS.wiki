@@ -125,6 +125,3 @@
     * ### Vender rastreador - CDU011
       - É checada lista de encomendas no servidor
       - O aparelho é empacotado com o chip e manual de instruções e é enviado
-    * ### Anexar rastreador - CDU012
-      - Caso o item seja pequeno, o usuário deve usar o adesivo traseiro
-      - Caso o item seja grande, o usuário pode esconder o rastreador no item
