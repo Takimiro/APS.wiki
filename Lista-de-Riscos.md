@@ -1,5 +1,6 @@
 # Lista de Riscos
 ## Em relação ao projeto
+* Falta de suporte das operadores no momento de implementação na comunicação entre a operadora e os chips
 * Alteração nos requisitos: constante troca de requisitos faz com que o projeto se prolongue
 * Insatisfação do cliente
 * Perda de investimento
