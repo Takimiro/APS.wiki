@@ -3,12 +3,12 @@
 Track-it é um aplicativo que visa oferecer mais segurança para seus pertences com mais flexibilidade, adicionando novas funcionalidades como comunicação e várias opções de rastreamento.
 
 * TODO: 
- * Primeira Interação
-   * Alguma coisa 
-   * Mais algo
- * Segunda Interação
-   * Isso  
-   * E tudo mais
+  * Primeira Interação
+    * Alguma coisa 
+    * Mais algo
+  * Segunda Interação
+    * Isso  
+    * E tudo mais
 
 * Gerencie seus itens com uma interface morderna e minimalista
 ![](https://camo.githubusercontent.com/cbe0db3be7dd4b0097eede2634ed1bf68e3e7233/68747470733a2f2f692e696d6775722e636f6d2f436365363675522e706e673f31)
