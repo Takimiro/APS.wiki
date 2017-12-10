@@ -12,6 +12,6 @@
 
 ![](https://i.imgur.com/r3k5yLB.png?1)
 
-* ### Pegar item - CDU042
+* ### Pegar Posição - CDU042
 
 ![](https://i.imgur.com/4KDGPka.png)
