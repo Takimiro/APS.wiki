@@ -4,14 +4,14 @@
 
 ![](https://i.imgur.com/pEOFjTo.png?1)
 
-* ### Adicionar item - 
+* ### Adicionar item - CDU001
 
 ![](https://i.imgur.com/RQfdZYC.png?1)
 
-* ### Associar transportador -
+* ### Associar transportador - CDU004
 
 ![](https://i.imgur.com/r3k5yLB.png?1)
 
-* ### Pegar item - 
+* ### Pegar item - CDU042
 
 ![](https://i.imgur.com/4KDGPka.png)
