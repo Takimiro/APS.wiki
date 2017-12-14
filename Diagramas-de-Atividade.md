@@ -6,7 +6,7 @@
 
 * ### Adicionar item - CDU001
 
-![](https://i.imgur.com/ymPd02m.png)
+![](https://i.imgur.com/Y4TW1Mv.png)
 
 * ### Associar transportador - CDU004
 
