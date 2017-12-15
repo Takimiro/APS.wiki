@@ -2,7 +2,7 @@
 
 * ### Notificar - CDU002
 
-![](https://i.imgur.com/pEOFjTo.png?1)
+![](https://i.imgur.com/Dx1q8Ld.jpg)
 
 * ### Adicionar item - CDU001
 
