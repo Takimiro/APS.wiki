@@ -2,11 +2,6 @@
 
 Track-it é um aplicativo que visa oferecer mais segurança para seus pertences com mais flexibilidade, adicionando novas funcionalidades como comunicação e várias opções de rastreamento.
 
-* Gerencie seus itens com uma interface morderna e minimalista
-![](https://camo.githubusercontent.com/cbe0db3be7dd4b0097eede2634ed1bf68e3e7233/68747470733a2f2f692e696d6775722e636f6d2f436365363675522e706e673f31)
-* Converse com os responsáveis pela entrega de seus pertences
-![](https://camo.githubusercontent.com/351ef3b748907fb353d9564c2f1d13408928557d/68747470733a2f2f692e696d6775722e636f6d2f6a3950495834622e706e67)
-
 # Tabela de conteúdo
 * 1° Iteração:
    * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
@@ -20,6 +15,13 @@ Track-it é um aplicativo que visa oferecer mais segurança para seus pertences 
    * Alguns itens podem estar em falta, nesse caso, procure nas páginas
 * 2° Interação:
    * Testes
+
+* Gerencie seus itens com uma interface morderna e minimalista
+![](https://camo.githubusercontent.com/cbe0db3be7dd4b0097eede2634ed1bf68e3e7233/68747470733a2f2f692e696d6775722e636f6d2f436365363675522e706e673f31)
+* Converse com os responsáveis pela entrega de seus pertences
+![](https://camo.githubusercontent.com/351ef3b748907fb353d9564c2f1d13408928557d/68747470733a2f2f692e696d6775722e636f6d2f6a3950495834622e706e67)
+
+
 ### EQUIPE
 
 *  Wermeson Rocha
