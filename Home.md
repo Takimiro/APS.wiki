@@ -8,14 +8,16 @@ Track-it é um aplicativo que visa oferecer mais segurança para seus pertences 
 ![](https://camo.githubusercontent.com/351ef3b748907fb353d9564c2f1d13408928557d/68747470733a2f2f692e696d6775722e636f6d2f6a3950495834622e706e67)
 
 # Tabela de conteúdo
-* [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
-* [Glossário](https://github.com/Takimiro/APS/wiki/Gloss%C3%A1rio)
-* [Cronograma](https://github.com/Takimiro/APS/wiki/Cronograma)
-* [Envolvidos](https://github.com/Takimiro/APS/wiki/Apresenta%C3%A7%C3%A3o)
-* [Lista de Riscos](https://github.com/Takimiro/APS/wiki/Lista-de-Riscos)
-* [Casos de Uso](https://github.com/Takimiro/APS/wiki/Casos-de-Uso)
-* [Modelo de Domínio e Diagramas de Sequências](https://github.com/Takimiro/APS/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
-* [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
+* 1° Iteração:
+   * [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
+   * [Glossário](https://github.com/Takimiro/APS/wiki/Gloss%C3%A1rio)
+   * [Cronograma](https://github.com/Takimiro/APS/wiki/Cronograma)
+   * [Envolvidos](https://github.com/Takimiro/APS/wiki/Apresenta%C3%A7%C3%A3o)
+   * [Lista de Riscos](https://github.com/Takimiro/APS/wiki/Lista-de-Riscos)
+   * [Casos de Uso](https://github.com/Takimiro/APS/wiki/Casos-de-Uso)
+   * [Modelo de Domínio e Diagramas de Sequências](https://github.com/Takimiro/APS/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
+   * [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
+   * Alguns itens podem estar em falta, nesse caso, procure nas páginas
 * 2° Interação:
    * Testes
 ### EQUIPE
