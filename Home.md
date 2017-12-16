@@ -14,7 +14,13 @@ Track-it é um aplicativo que visa oferecer mais segurança para seus pertences 
    * [Diagramas de Interação](https://github.com/Takimiro/APS/wiki/Diagramas-de-Intera%C3%A7%C3%A3o)
    * Alguns itens podem estar em falta, nesse caso, procure nas páginas
 * 2° Interação:
-   * Testes
+   
+   * [Diagrama de Classes](https://github.com/Takimiro/APS/wiki/Diagrama-de-classes)
+   * [Diagrama de Pacotes](https://github.com/Takimiro/APS/wiki/Diagrama-de-Pacotes)
+   * [Diagrama de Atividade](https://github.com/Takimiro/APS/wiki/Diagramas-de-Atividade)
+   * [Diagrama de Máquina de Estados](https://github.com/Takimiro/APS/wiki/Diagrama-de-M%C3%A1quina-de-Estado)
+   * [Código](https://github.com/Takimiro/APS/tree/master/Track-it/src/br/com/ufc/track_it)
+   * [Testes](https://github.com/Takimiro/APS/blob/master/Track-it/src/br/com/ufc/track_it/tests/Testing.java)
 
 * Gerencie seus itens com uma interface morderna e minimalista
 ![](https://camo.githubusercontent.com/cbe0db3be7dd4b0097eede2634ed1bf68e3e7233/68747470733a2f2f692e696d6775722e636f6d2f436365363675522e706e673f31)
